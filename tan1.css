@@ -1,0 +1,67 @@
+/* เลือกฟอนต์ให้ดูทันสมัยขึ้น (ถ้ามีฟอนต์ไทยสวยๆ ในเครื่อง) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* สีพื้นหลังเว็บอ่อนๆ ไม่ให้ขาวแสบตา */
+    padding: 20px;
+}
+
+table {
+    width: 90%; /* ให้ตารางกว้างเกือบเต็มจอแต่มีขอบ */
+    max-width: 1200px;
+    margin: 0 auto; /* จัดตารางอยู่กลางหน้าจอ */
+    border-collapse: collapse; /* รวมเส้นขอบ */
+    background-color: white; /* พื้นหลังตารางสีขาวสะอาด */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* เพิ่มเงาให้ตารางดูมีมิติ */
+    border-radius: 10px; /* เพิ่มความโค้งมน (ต้องคู่กับ overflow: hidden) */
+    overflow: hidden;
+    border: none; /* เอาเส้นขอบนอกสุดออกเพื่อให้ดูทันสมัย */
+}
+
+/* แต่งหัวตารางให้ดูเด่น */
+th {
+    background-color: #333; /* หัวตารางสีเข้ม */
+    color: white; /* ตัวหนังสือสีขาว */
+    padding: 15px;
+    font-size: 1.1rem;
+    border-bottom: 3px solid #ff4757; /* เพิ่มเส้นสีแดงใต้หัวข้อให้ดูดุดัน */
+}
+
+/* แต่งช่องข้อมูล */
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee; /* เส้นคั่นบางๆ สีเทาอ่อน */
+    text-align: center;
+    vertical-align: middle; /* จัดให้อยู่กึ่งกลางแนวดิ่ง */
+}
+
+/* แต่งรูปภาพให้สวย */
+img {
+    width: 150px; /* ปรับขนาดให้เท่ากัน */
+    height: auto;
+    border-radius: 8px; /* ทำมุมรูปให้มน */
+    transition: transform 0.3s; /* ใส่เอฟเฟกต์ตอนเอาเมาส์ไปวาง */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* เอฟเฟกต์เวลาเอาเมาส์ไปชี้ที่รูป (Hover) */
+img:hover {
+    transform: scale(1.1); /* รูปจะขยายขึ้นนิดหน่อย */
+    cursor: pointer;
+}
+
+/* เพิ่มสีสลับแถว (Zebra Stripe) ให้ดูง่าย */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* เมื่อเอาเมาส์ชี้ที่แถว ให้เปลี่ยนสีไฮไลท์ */
+tr:hover {
+    background-color: #fff1f2;
+}
+
+/* แต่งดาวสีทอง */
+td:nth-child(4) {
+    color: #f1c40f; /* สีทอง */
+    font-size: 1.2rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
